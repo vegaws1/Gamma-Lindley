@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "A Gamma–Lindley q-Distribution for Deep Probabilistic Regression of Positive Data"
+authors:
+  - family-names: Bouzida
+    given-names: Imed
+  - family-names: Zitouni
+    given-names: Mouna
+  - family-names: Naifar
+    given-names: Omar
+    email: omar.naifar@enis.tn
+date-released: 2026-06-22
+license: MIT
+repository-code: "https://github.com/vegaws1/Gamma-Lindley"
+keywords:
+  - Gamma-Lindley q-distribution
+  - Jackson q-calculus
+  - q-gamma function
+  - deep probabilistic regression
+  - conditional density estimation
+  - predictive uncertainty
+  - positive data

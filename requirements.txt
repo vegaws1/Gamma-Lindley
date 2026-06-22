@@ -1,0 +1,10 @@
+# Python dependencies for the Gamma-Lindley q-distribution experiments.
+# Developed and tested with Python 3.12 on CPU (no GPU required).
+# The lower bounds below are conservative; newer versions are expected to work.
+# For an exact-version snapshot of your environment, run:  pip freeze > requirements-lock.txt
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+matplotlib>=3.6
+torch>=2.0
+scikit-learn>=1.2
